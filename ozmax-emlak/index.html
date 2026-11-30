@@ -524,6 +524,10 @@ body.gezindi .ust-orta{animation:yerlestiTel .9s var(--ease) .3s both}
 .urun-kart-alt i{display:block;width:3px;height:3px;border-radius:50%;background:rgba(244,238,226,.34);font-style:normal}
 .urun-kart.bos .urun-kart-bilgi{justify-content:center;align-items:center;padding:0 0 14px;color:rgba(244,238,226,.5)}
 .urun-not{margin:0;padding-top:clamp(12px,2vh,18px);border-top:1px solid rgba(244,238,226,.12);font:400 clamp(12px,1.05vw,14px)/1.5 var(--serif);letter-spacing:.01em;color:rgba(244,238,226,.56)}
+.urun-kvkk{margin:0;padding-top:clamp(12px,2vh,18px);border-top:1px solid rgba(255,77,79,.4);color:#ff4d4f}
+.urun-kvkk h2{font:italic 400 clamp(15px,1.7vw,19px)/1.15 var(--serif);letter-spacing:.01em;margin:0 0 .55em;color:#ff4d4f}
+.urun-kvkk p{margin:0 0 .55em;font:400 clamp(10.5px,.95vw,12px)/1.55 var(--sans);letter-spacing:.01em;color:#ff4d4f}
+.urun-kvkk p:last-child{margin-bottom:0}
 
 .urun-duzen[hidden]{display:none}
 .urun-durum{margin:0;font:400 12px/1.6 var(--sans);color:var(--vurgu)}
@@ -690,6 +694,11 @@ img{-webkit-user-drag:none;user-drag:none}
     </div>
     <div class="urun-izgara" id="urunIzgara"></div>
     <p class="urun-not" id="urunNot">Bir ilana dokun, evin bütün özelliklerini gör.</p>
+  <section class="urun-kvkk" aria-labelledby="gizlilik-baslik">
+    <h2 id="gizlilik-baslik">Gizlilik ve KVKK</h2>
+    <p>Bu sayfa çerez kullanmaz, ziyaret verisini bir sunucuya göndermez ve dışarıdan analiz aracı yüklemez. Sayfadaki iletişim bağlantıları yalnızca sizin başlatmanızla WhatsApp mesajına dönüşür; bilgiler başka bir yere kaydedilmez.</p>
+    <p>Mesajda paylaştığınız ad, telefon ve araç bilgileri yalnızca talebinizi yanıtlamak için kullanılır. Kayıtların silinmesini istemek için işletmeyi telefonla arayabilirsiniz; 6698 sayılı KVKK kapsamındaki talepler bu numara üzerinden alınır.</p>
+  </section>
   </div>
   <section class="urun-panel" id="urunPanel" aria-hidden="true"></section>
 </div>
@@ -791,16 +800,7 @@ img{-webkit-user-drag:none;user-drag:none}
     <button class="tam-ekran" id="tamEkran" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v3M16 3h3a2 2 0 0 1 2 2v3M8 21H5a2 2 0 0 1-2-2v-3M16 21h3a2 2 0 0 0 2-2v-3"/></svg><span>Tam ekran</span></button>
 </footer>
   <p class="sr" id="durum"></p>
-<style>
-#gizlilik{max-width:1180px;margin:0 auto;padding:clamp(28px,6vw,72px) clamp(20px,5vw,56px);border-top:1px solid rgba(255,250,234,.16)}
-#gizlilik h2{font-family:'Instrument Serif',serif;font-size:clamp(1.4rem,2.6vw,2rem);margin:0 0 .6em}
-#gizlilik p{max-width:62ch;line-height:1.6;opacity:.75;margin:0 0 .8em}
-</style>
-<section id="gizlilik" aria-labelledby="gizlilik-baslik">
-<h2 id="gizlilik-baslik">Gizlilik ve KVKK</h2>
-<p>Bu sayfa çerez kullanmaz, ziyaret verisini bir sunucuya göndermez ve dışarıdan analiz aracı yüklemez. Sayfadaki iletişim bağlantıları yalnızca sizin başlatmanızla WhatsApp mesajına dönüşür; bilgiler başka bir yere kaydedilmez.</p>
-<p>Mesajda paylaştığınız ad, telefon ve araç bilgileri yalnızca talebinizi yanıtlamak için kullanılır. Kayıtların silinmesini istemek için işletmeyi telefonla arayabilirsiniz; 6698 sayılı KVKK kapsamındaki talepler bu numara üzerinden alınır.</p>
-</section>
+
 </main>
 
 <script>
