@@ -1,54 +1,54 @@
 {
   "satilik": [
     {
-      "baslik": "Kazımdirik'te ferah 3+1 daire",
+      "baslik": "Ege Üniversitesi Hastanesi Karşısı Yatırımlık Daire",
       "konum": "Kazımdirik, Bornova",
-      "brut": 145,
+      "brut": 120,
       "oda": "3+1",
-      "fiyat": 6850000,
-      "foto": ["art/salon.webp", "art/mutfak.webp", "art/yatak.webp"]
+      "fiyat": 4900000,
+      "foto": ["art/ilan-404-1.webp", "art/ilan-404-2.webp", "art/ilan-404-3.webp"]
     },
     {
-      "baslik": "Erzene'de bakımlı 2+1 daire",
-      "konum": "Erzene, Bornova",
-      "brut": 95,
+      "baslik": "Özkanlar Migros Karşısı Yatırımlık Daire",
+      "konum": "Kazımdirik, Bornova",
+      "brut": 87,
       "oda": "2+1",
-      "fiyat": 4200000,
-      "foto": ["art/mutfak.webp", "art/giris.webp", "art/banyo.webp"]
+      "fiyat": 4450000,
+      "foto": ["art/ilan-398-1.webp", "art/ilan-398-2.webp", "art/ilan-398-3.webp"]
     },
     {
-      "baslik": "Çamlık'ta bahçeli dubleks",
-      "konum": "Çamlık, Bornova",
-      "brut": 210,
-      "oda": "4+1",
-      "fiyat": 11500000,
-      "foto": ["art/teras.webp", "art/dis.webp", "art/salon.webp"]
+      "baslik": "Özkanlar Migros Yakını Yatırımlık Daire",
+      "konum": "Manavkuyu, Bayraklı",
+      "brut": 125,
+      "oda": "3+1",
+      "fiyat": 4850000,
+      "foto": ["art/ilan-399-1.webp", "art/ilan-399-2.webp", "art/ilan-399-3.webp"]
     }
   ],
   "kiralik": [
     {
-      "baslik": "Kazımdirik'te eşyalı 2+1 daire",
-      "konum": "Kazımdirik, Bornova",
-      "brut": 105,
+      "baslik": "Evka-3 Metro Karşısında Doğalgazlı Arakat Daire",
+      "konum": "Erzene, Bornova",
+      "brut": 85,
       "oda": "2+1",
-      "fiyat": 32000,
-      "foto": ["art/oyun.webp", "art/salon.webp", "art/yatak.webp"]
-    },
-    {
-      "baslik": "Bornova merkezde 1+1 daire",
-      "konum": "Bornova Merkez",
-      "brut": 60,
-      "oda": "1+1",
-      "fiyat": 21500,
-      "foto": ["art/yatak.webp", "art/banyo.webp", "art/giris.webp"]
-    },
-    {
-      "baslik": "Evka 3'te geniş 3+1 daire",
-      "konum": "Evka 3, Bornova",
-      "brut": 130,
-      "oda": "3+1",
       "fiyat": 38000,
-      "foto": ["art/salon.webp", "art/mutfak.webp", "art/teras.webp"]
+      "foto": ["art/ilan-403-1.webp", "art/ilan-403-2.webp", "art/ilan-403-3.webp"]
+    },
+    {
+      "baslik": "Ege Üniversitesi Hastanesi Karşısı Doğalgazlı Kiralık",
+      "konum": "Kazımdirik, Bornova",
+      "brut": 145,
+      "oda": "3+1",
+      "fiyat": 32000,
+      "foto": ["art/ilan-401-1.webp", "art/ilan-401-2.webp", "art/ilan-401-3.webp"]
+    },
+    {
+      "baslik": "Ege Üniversitesi Yakını Eşyalı Doğalgazlı Daire",
+      "konum": "Kazımdirik, Bornova",
+      "brut": 115,
+      "oda": "3+1",
+      "fiyat": 62000,
+      "foto": ["art/ilan-405-1.webp", "art/ilan-405-2.webp", "art/ilan-405-3.webp"]
     }
   ]
 }
