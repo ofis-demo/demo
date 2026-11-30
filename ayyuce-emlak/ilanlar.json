@@ -6,6 +6,7 @@
       "brut": 120,
       "oda": "3+1",
       "fiyat": 4900000,
+      "kaynak": "https://www.hepsiemlak.com/izmir-bornova-kazimdirik-satilik/daire/19065-404",
       "foto": ["art/ilan-404-1.webp", "art/ilan-404-2.webp", "art/ilan-404-3.webp"]
     },
     {
@@ -14,6 +15,7 @@
       "brut": 87,
       "oda": "2+1",
       "fiyat": 4450000,
+      "kaynak": "https://www.hepsiemlak.com/izmir-bornova-kazimdirik-satilik/daire/19065-398",
       "foto": ["art/ilan-398-1.webp", "art/ilan-398-2.webp", "art/ilan-398-3.webp"]
     },
     {
@@ -22,6 +24,7 @@
       "brut": 125,
       "oda": "3+1",
       "fiyat": 4850000,
+      "kaynak": "https://www.hepsiemlak.com/izmir-bayrakli-manavkuyu-satilik/daire/19065-399",
       "foto": ["art/ilan-399-1.webp", "art/ilan-399-2.webp", "art/ilan-399-3.webp"]
     }
   ],
@@ -32,6 +35,7 @@
       "brut": 85,
       "oda": "2+1",
       "fiyat": 38000,
+      "kaynak": "https://www.hepsiemlak.com/izmir-bornova-erzene-kiralik/daire/19065-403",
       "foto": ["art/ilan-403-1.webp", "art/ilan-403-2.webp", "art/ilan-403-3.webp"]
     },
     {
@@ -40,6 +44,7 @@
       "brut": 145,
       "oda": "3+1",
       "fiyat": 32000,
+      "kaynak": "https://www.hepsiemlak.com/izmir-bornova-kazimdirik-kiralik/daire/19065-401",
       "foto": ["art/ilan-401-1.webp", "art/ilan-401-2.webp", "art/ilan-401-3.webp"]
     },
     {
@@ -48,6 +53,7 @@
       "brut": 115,
       "oda": "3+1",
       "fiyat": 62000,
+      "kaynak": "https://www.hepsiemlak.com/izmir-bornova-kazimdirik-kiralik/daire/19065-405",
       "foto": ["art/ilan-405-1.webp", "art/ilan-405-2.webp", "art/ilan-405-3.webp"]
     }
   ]

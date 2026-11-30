@@ -19,6 +19,12 @@ window.addEventListener("afterprint",function(){document.body.style.display=""})
 <title>Özmax Emlak — Portföy filmi</title>
 <meta name="description" content="Özmax Emlak — Villa Kıyı için tek sahneli ev filmi. Oda oda, fare tekerleğiyle ilerleyen bir portföy turu.">
 <meta name="theme-color" content="#080d09">
+<meta property="og:site_name" content="Özmax Emlak">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="Özmax Emlak — Portföy filmi">
+<meta property="og:description" content="Özmax Emlak portföy filmi: evin odalarını sayfada gezinerek görün.">
+<meta name="twitter:card" content="summary">
 <link rel="preload" as="font" type="font/woff2" href="fonts/instrument-serif-400.woff2" crossorigin>
 <link rel="preload" as="image" href="art/dis.webp">
 <link rel="preload" as="image" href="art/film-1.webp" media="(min-aspect-ratio:4/5)">
@@ -524,6 +530,11 @@ body.gezindi .ust-orta{animation:yerlestiTel .9s var(--ease) .3s both}
 .urun-kart-alt i{display:block;width:3px;height:3px;border-radius:50%;background:rgba(244,238,226,.34);font-style:normal}
 .urun-kart.bos .urun-kart-bilgi{justify-content:center;align-items:center;padding:0 0 14px;color:rgba(244,238,226,.5)}
 .urun-not{margin:0;padding-top:clamp(12px,2vh,18px);border-top:1px solid rgba(244,238,226,.12);font:400 clamp(12px,1.05vw,14px)/1.5 var(--serif);letter-spacing:.01em;color:rgba(244,238,226,.56)}
+.urun-kaynak-not{margin:0;font:400 clamp(11px,.95vw,13px)/1.6 var(--sans);letter-spacing:.01em;color:rgba(244,238,226,.5)}
+.urun-kaynak-not[hidden]{display:none}
+.urun-kaynak{display:inline-flex;align-items:center;gap:.4em;margin:0 0 clamp(10px,1.6vh,14px);font:500 clamp(11px,.9vw,12.5px)/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--vurgu);text-decoration:none;border-bottom:1px solid rgba(195,154,103,.4);padding-bottom:.45em;transition:color .3s,border-color .3s}
+.urun-kaynak:hover,.urun-kaynak:focus-visible{color:var(--fildisi);border-color:rgba(244,238,226,.6)}
+.urun-kaynak span{font-size:.95em}
 
 .urun-duzen[hidden]{display:none}
 .urun-durum{margin:0;font:400 12px/1.6 var(--sans);color:var(--vurgu)}
@@ -689,6 +700,7 @@ img{-webkit-user-drag:none;user-drag:none}
       <span class="urun-say" id="urunSay">0 / 3</span>
     </div>
     <div class="urun-izgara" id="urunIzgara"></div>
+    <p class="urun-kaynak-not" id="urunKaynakNot" hidden>İlanlar işletmenin kendi portföyünden alınmıştır; her ilanın kaynağı, ilan sayfasındaki “İlanı kaynağında doğrula” bağlantısındadır.</p>
     <p class="urun-not" id="urunNot">Bir ilana dokun, evin bütün özelliklerini gör.</p>
 </div>
   <section class="urun-panel" id="urunPanel" aria-hidden="true"></section>
@@ -774,11 +786,11 @@ img{-webkit-user-drag:none;user-drag:none}
       <h2>Bir ev değil, <em>bir hayat.</em></h2>
       <p class="aciklama">Villa Kıyı'yı yerinde görmek için randevu alın; kalanını birlikte planlayalım.</p>
       <div class="son-iletisim">
-        <a class="son-dugme" href="mailto:merhaba@ozmaxemlak.com">Randevu al <span>↗</span></a>
+        <a class="son-dugme" href="#">Randevu al <span>↗</span></a>
         <div class="son-bilgi">
-          <a href="mailto:merhaba@ozmaxemlak.com">merhaba@ozmaxemlak.com</a>
+          <a href="#">E-posta eklenmedi</a>
           <span class="demo-uyari">DEMODUR KULLANILAMAZ</span>
-          <span>Manisa</span>
+          <span>İzmir</span>
         </div>
       </div>
       <p class="son-not">Örnek site · Tüm portföy bilgileri kurgusaldır.</p>
@@ -1632,13 +1644,15 @@ img{-webkit-user-drag:none;user-drag:none}
       '</button>';
   }
   function ciz(){
-    var html='', dolu=0, i, v;
+    var html='', dolu=0, i, v, kaynakVar=false;
     for(i=0;i<LIMIT;i++){
       v=(yer[tur]&&yer[tur][i])||{foto:[]};
       if(!v.foto) v.foto=[];
-      if(doluMu(v)){ dolu++; html+=kartHTML(tur,i,v); }
+      if(doluMu(v)){ dolu++; if(v.kaynak) kaynakVar=true; html+=kartHTML(tur,i,v); }
       else if(yonetici){ html+=kartHTML(tur,i,v); }
     }
+    var kn=document.getElementById('urunKaynakNot');
+    if(kn) kn.hidden=!kaynakVar;
     izgara.classList.toggle('bos', !dolu&&!yonetici);
     izgara.innerHTML=(!dolu&&!yonetici)
       ? '<p class="urun-bos-not">Yayınlanmış ilan yok.</p>'
@@ -1726,6 +1740,7 @@ img{-webkit-user-drag:none;user-drag:none}
       '</div>'+
       (satirlar?'<dl class="urun-ozellik">'+satirlar+'</dl>':'')+
       (v.aciklama?'<p class="urun-aciklama">'+kacis(v.aciklama)+'</p>':'')+
+      (v.kaynak?'<a class="urun-kaynak" href="'+kacis(v.kaynak)+'" target="_blank" rel="noopener noreferrer">İlanı kaynağında doğrula <span aria-hidden="true">↗</span></a>':'')+
       '<div class="urun-detay-alt">'+
         (yonetici?'<button class="urun-detay-dugme" type="button" data-duzen="1">İlanı düzenle</button>':'')+
         (telLink()?'<a class="urun-detay-dugme ince" href="'+kacis(telLink())+'">Bilgi al</a>':'')+
