@@ -1,0 +1,54 @@
+{
+  "satilik": [
+    {
+      "baslik": "Kazımdirik'te ferah 3+1 daire",
+      "konum": "Kazımdirik, Bornova",
+      "brut": 145,
+      "oda": "3+1",
+      "fiyat": 6850000,
+      "foto": ["art/salon.webp", "art/mutfak.webp", "art/yatak.webp"]
+    },
+    {
+      "baslik": "Erzene'de bakımlı 2+1 daire",
+      "konum": "Erzene, Bornova",
+      "brut": 95,
+      "oda": "2+1",
+      "fiyat": 4200000,
+      "foto": ["art/mutfak.webp", "art/giris.webp", "art/banyo.webp"]
+    },
+    {
+      "baslik": "Çamlık'ta bahçeli dubleks",
+      "konum": "Çamlık, Bornova",
+      "brut": 210,
+      "oda": "4+1",
+      "fiyat": 11500000,
+      "foto": ["art/teras.webp", "art/dis.webp", "art/salon.webp"]
+    }
+  ],
+  "kiralik": [
+    {
+      "baslik": "Kazımdirik'te eşyalı 2+1 daire",
+      "konum": "Kazımdirik, Bornova",
+      "brut": 105,
+      "oda": "2+1",
+      "fiyat": 32000,
+      "foto": ["art/oyun.webp", "art/salon.webp", "art/yatak.webp"]
+    },
+    {
+      "baslik": "Bornova merkezde 1+1 daire",
+      "konum": "Bornova Merkez",
+      "brut": 60,
+      "oda": "1+1",
+      "fiyat": 21500,
+      "foto": ["art/yatak.webp", "art/banyo.webp", "art/giris.webp"]
+    },
+    {
+      "baslik": "Evka 3'te geniş 3+1 daire",
+      "konum": "Evka 3, Bornova",
+      "brut": 130,
+      "oda": "3+1",
+      "fiyat": 38000,
+      "foto": ["art/salon.webp", "art/mutfak.webp", "art/teras.webp"]
+    }
+  ]
+}

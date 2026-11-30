@@ -1,0 +1,76 @@
+EMLAK ATÖLYESİ ŞABLONU — KAYNAKLAR
+
+Site tek dosyadır (index.html); CSS ve JavaScript sayfanın içindedir.
+Açılışta 9 saniyelik bir işletme filmi oynar. Altı kare, her biri 1 saniye,
+tek bir hikâyeyi anlatır: emlakçının ofiste genç çifti karşılaması, birlikte
+çay, evi gezen emlakçı, evi beğenip el sıkışma, ev sahibiyle pazarlık ve tapu
+sevinci. Yüzler her karede aynıdır: emlakçı 30'lu yaşlarda bir erkek, ev
+sahibi 70'li yaşlarda bir bey, evi alanlar 25 yaşında bir erkek ve 23 yaşında
+bir kadın. Son 3 saniye işletme adı bölümüdür: film koyu, bulanık bir dış
+cepheye geçer, ad harf harf aynı efektle iner. Film link açılır açılmaz kendiliğinden oynar; ekranda başlat düğmesi
+yoktur, film bitince site kendiliğinden açılır. Ardından giriş gösterisi gelir: işletme adı harf harf
+ekranın ortasına düşer, numara altta belirir; ilk tekerlek hareketinde ad ve
+numara uçar, gösteri biter.
+Film bitince ne işletme adı ne numara görünür; ilk fare tekerleği
+hareketinde ikisi de telefon efektiyle (blur + yukarıdan) yerine oturur:
+işletme adı ve numara sayfanın en üst ortasında tek bir kilit hâlinde
+durur; numaranın sonunda ahize ikonu vardır, numara satırı işletme adıyla
+aynı boyda ve aynı genişliktedir. Numara biçimi 0 555 111 22 33.
+Sonra tek sahnede evin odaları fare tekerleğiyle ilerler. Akış yalnız fare
+tekerleği (ve eşdeğeri dokunma/klavye) ile ilerler; sayfa kaymaz. Çalışırken
+hiçbir CDN, font servisi, harita veya API çağrılmaz. Alt şeritte tam ekran
+düğmesi vardır; sayfada tanıtım videosu düğmesi yoktur.
+
+ÜRÜNLER
+Numaranın altındaki "İlanlarımız" düğmesi portföy katmanını açar. Katman yalnız
+tarayıcı görünümünü kaplar (cihaz tam ekranı istemez); telefonda ve
+bilgisayarda aynı düzen çalışır. Satılık ve kiralık sekmelerinin her birinde
+üç ilan vardır; satılık tunç, kiralık adaçayı rengiyle ayrılır. Bir karta
+dokununca ilan ekranı açılır: en fazla beş fotoğraf, fiyat (kiralıkta kira ve
+depozito) ve evin bütün özellikleri (m², oda, banyo, kat, ısıtma, tapu, cephe,
+manzara, otopark, asansör, balkon, bahçe, havuz, aidat, kredi, eşya, açıklama)
+girilir. İlanlar siteyle birlikte yayınlanan ilanlar.json dosyasından okunur:
+ziyaretçi yalnız bakar; ekleyen, düzelten, silen yalnız site sahibidir. Dolu
+bir ilana dokununca özelliklerin okunduğu detay ekranı gelir.
+
+İLANLAR / YÖNETİM
+İlanlar index.html'in yanındaki ilanlar.json dosyasından okunur; ziyaretçi
+ilan ekleyemez, düzenleme düğmesini görmez. Site kendi bilgisayarındaki
+dosyadan (file://) ya da localhost'tan açıldığında düzenleme açıktır; kayıt
+tarayıcıda durur, "Yayınla" düğmesi ilanlar.json dosyasını indirir.
+
+ODALAR
+art/dis.jpg — havuzlu dış cephe, akşam
+art/giris.jpg — çift yükseklikli hol ve meşe merdiven
+art/oyun.jpg — bilardo masası, kitaplık ve bar nişi
+art/mutfak.jpg — meşe dolaplar, taş ada ve bahçeye açılan cam
+art/salon.jpg — çift yükseklikli salon ve kıyıya bakan cam cephe
+art/yatak.jpg — kıyıya bakan yatak odası
+art/banyo.jpg — traverten banyo, pirinç armatür
+art/teras.jpg — havuz kenarında akşam sofrası
+Kareler aynı evin odalarıdır; bu şablon için yapay zekâ ile üretildi.
+Stok fotoğraf veya başka bir siteye ait görsel kullanılmadı. Film, evin
+oda sayısına göre 5–8 sahne arasında üretilebilir.
+
+AÇILIŞ FİLMİ
+toplam 9 sn · 6 kare (her biri 1 sn) + 3 sn marka kartı
+art/film-1…6.jpg — hikâye kareleri, 1280×720
+art/film-1…6-dikey.jpg — aynı karelerin 9:16 dikey kopyaları, 752×1392
+art/dis.jpg — 3 sn süren marka kartının bulanık zemini
+Film bir video dosyası değil, kare dizisidir (CSS animasyonu): tarayıcı
+otomatik oynatmayı engellese de — WhatsApp/Safari gibi uygulama içi
+tarayıcılar dâhil — film kendiliğinden akar, ekrana dokunmak gerekmez.
+Kareler object-fit:cover ile ekranı bant bırakmadan doldurur;
+telefonda dikey kopya, masaüstünde yatay kare devreye girer.
+Film işletme adından bağımsızdır; ad ve numara HTML katmanında yazılır,
+böylece her işletme aynı filmi kendi adıyla oynatır.
+
+YAZI TİPLERİ
+Instrument Serif (normal + italik, latin/latin-ext) — SIL Open Font License
+Manrope (değişken) — SIL Open Font License
+Dosyalar fonts/ klasöründedir; sistemde kurulu olmaları gerekmez.
+
+ÖRNEK İÇERİK
+Portföy adı, oda bilgileri ve iletişim bilgileri kurgusaldır; sayfada
+"Örnek site · Tüm portföy bilgileri kurgusaldır" notu görünür.
+Form yoktur; randevu düğmesi e-posta bağlantısıdır.
