@@ -1,6 +1,0 @@
-Kaynak ve lisans notu — berber-selim
-
-- Fontlar: Instrument Serif ve Instrument Sans, SIL Open Font License 1.1; woff2 olarak sayfaya gömülü.
-- Fotoğraflar: `art/` altındaki kareler proje içindeki yerel kare havuzundan; stok görsel ve dış servis yok.
-- Sayfa CDN, harita, analiz veya font servisi çağırmaz; ziyaret verisi dışarı gitmez.
-- Telefon, adres ve çalışma saati işletmenin verdiği bilgidir.
