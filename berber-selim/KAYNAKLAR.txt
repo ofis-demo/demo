@@ -1,0 +1,32 @@
+ATÖLYE ŞABLONU — KAYNAKLAR
+
+Site tek dosyadır (index.html); CSS ve JavaScript sayfanın içindedir.
+Bu şablon emlak atölyesinin akışını bütün sektörlere taşır; seçili sektör: Erkek Berber.
+
+AÇILIŞ FİLMİ
+9 sn · 6 kare (her biri 1 sn) + 3 sn marka kartı. Film video değil, kare
+dizisidir (CSS animasyonu): tarayıcı otomatik oynatmayı engellese de akar.
+Kareler art/film-1…6.jpg; marka kartının zemini art/dis.jpg.
+
+SAHNE
+Tek sabit sahne; sayfa kaymaz, fare tekerleği (ve eşdeğeri dokunma/klavye)
+altı sahneyi ilerletir. Fotoğraflar art/s1…s6.jpg.
+
+KATALOG
+Numaranın altındaki düğme katalog katmanını açar: iki sekme (Kesim / Bakım),
+her sekmede üç kayıt, beş fotoğraf, fiyat ve sektörün kendi alanları.
+Ziyaretçi yalnız bakar; ekleyen, düzelten, silen site sahibidir
+(alanadı/?yonetim=ANAHTAR). Katalog /api/ilanlar yolundan okunur;
+sunucu yoksa yanındaki ilanlar.json dosyası kullanılır.
+
+YAZI TİPLERİ
+Instrument Serif (normal + italik, latin/latin-ext) ve Manrope — SIL OFL.
+Dosyalar fonts/ klasöründedir; sistemde kurulu olmaları gerekmez.
+
+FOTOĞRAFLAR
+Sektörün gömülü film kareleri; yapay zekâ üretimi. Stok görsel yoktur ve
+site çalışırken hiçbir dış istek yapılmaz.
+
+ÖRNEK İÇERİK
+Ad, sahne ve iletişim bilgileri kurgusaldır; sayfada
+"Örnek site · Tüm hizmetler bilgileri kurgusaldır" notu görünür.
