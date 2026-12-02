@@ -1,0 +1,36 @@
+SEKTÖR FİLMİ — KAYNAKLAR
+
+Site tek dosyadır (index.html); CSS ve JavaScript sayfanın içindedir.
+Tek bölüm vardır: tam ekran sahne. Açılışta bir film vuruşu kadar
+(4,6 sn) süren bir gösteri oynar: önce işletmenin dükkân cephesi,
+sonra bir iş detayı, kapanışta sektörün lüks mekân fotoğrafı
+(art/luks.jpg) gelir. İşletme adı ekranın üst kısmında durur; harfleri
+yukarıdan matrix yağmuru gibi düşüp yerine oturur; her harfin
+arkasında dikey bir ışık izi kalır. Sektör adı ve
+hizmetler ekranın en altındaki kayan tabelada akar.
+Tıklayarak veya Esc ile geçilebilir; ardından film kendi akar,
+fare tekerleğiyle ileri ve geri sarılır.
+Sayfa kaymaz; çalışırken hiçbir CDN, font servisi veya API çağrılmaz.
+
+GÖRSELLER
+art/1.jpg … art/9.jpg — aynı işletmenin mekân, iş, ekip, detay ve
+yakın plan kareleri. Dokuz fotoğraf ücretsiz yapay zekâ üretimiyle
+hazırlandı; aynı mekân, aynı ışık ve aynı paletle üretildikleri için
+kareler arası geçiş kesme değil, kameranın devamı gibi okunur. Her
+karede kamera yavaşça kayar; geçişte gelen kare bulanıktan odağa
+oturur ve bir ışık süpürmesi kareyi takip eder. Stok fotoğraf yoktur.
+
+KARTVİZİT
+Soldaki cam kart orta tuşla (ve ok tuşlarıyla) değişir: her karede
+sektörün hizmeti, süreci, ekibi, adresi ve çalışma saati yazar.
+“Haritada aç” bağlantısı Google Maps aramasını açar; harita gömülü
+değildir, sayfa çalışırken dış istek yapılmaz.
+
+YAZI TİPLERİ
+Instrument Serif (normal + italik) — SIL Open Font License
+Manrope (değişken) — SIL Open Font License
+
+ÖRNEK İÇERİK
+İşletme adı, hizmet metinleri ve iletişim bilgileri kurgusaldır;
+sayfada "Örnek site · İşletme ve iletişim bilgileri kurgusaldır"
+notu görünür. Form yoktur; düğme e-posta bağlantısıdır.
