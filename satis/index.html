@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emlak Ofisi İçin İngilizce Web Sitesi Şablonu | Prime House</title>
+<meta name="description" content="Yabancı müşteriye satış yapan emlak ofisleri için hazır İngilizce tek sayfalık web sitesi. Tek HTML dosyası, hosting gerekmez, 10 dakikada yayında. 2.499 TL.">
+<link rel="canonical" href="https://ofis-demo.github.io/demo/satis/">
+<meta name="robots" content="index,follow">
+
+<meta property="og:type" content="product">
+<meta property="og:title" content="Emlak Ofisi İçin İngilizce Web Sitesi Şablonu">
+<meta property="og:description" content="Tek dosya, hosting gerekmez. Yabancı müşterinize profesyonel görünen İngilizce site. 2.499 TL.">
+<meta property="og:url" content="https://ofis-demo.github.io/demo/satis/">
+<meta property="og:image" content="https://ofis-demo.github.io/demo/satis/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preload" href="hero.jpg" as="image">
+<style>
+  :root{
+    --ink:#0A0A10; --ink-2:#12121B; --line:rgba(244,238,226,.14);
+    --cream:#F4EEE2; --muted:#9C9384; --gold:#C9A227; --gold-2:#E8DCC0;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--ink); color:var(--cream);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased; line-height:1.6;
+  }
+  a{color:inherit}
+  .wrap{width:min(1120px,100% - 40px); margin-inline:auto}
+  .serif{font-family:Georgia,"Times New Roman",serif}
+
+  /* header */
+  header{
+    position:sticky; top:0; z-index:50;
+    background:rgba(10,10,16,.88); backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex; align-items:center; justify-content:space-between; height:64px}
+  .brand{font-family:Georgia,serif; font-size:20px; letter-spacing:.02em}
+  .brand span{color:var(--gold)}
+  .nav a.cta{
+    text-decoration:none; border:1px solid var(--gold); color:var(--gold-2);
+    padding:9px 18px; border-radius:2px; font-size:13px; letter-spacing:.08em;
+    text-transform:uppercase; transition:.2s;
+  }
+  .nav a.cta:hover{background:var(--gold); color:#0A0A10}
+
+  /* hero */
+  .hero{position:relative; overflow:hidden; border-bottom:1px solid var(--line)}
+  .hero-img{
+    position:absolute; inset:0; width:100%; height:100%; object-fit:cover;
+    opacity:.42; filter:grayscale(.15);
+  }
+  .hero::after{
+    content:""; position:absolute; inset:0;
+    background:linear-gradient(to top,var(--ink) 4%,rgba(10,10,16,.55) 55%,rgba(10,10,16,.35) 100%);
+  }
+  .hero-in{position:relative; z-index:2; padding:110px 0 96px; max-width:760px}
+  .eyebrow{
+    font-size:12px; letter-spacing:.22em; text-transform:uppercase;
+    color:var(--gold); margin:0 0 22px;
+  }
+  h1{
+    font-family:Georgia,serif; font-weight:400; font-size:clamp(34px,5.4vw,62px);
+    line-height:1.08; margin:0 0 24px; letter-spacing:-.01em;
+  }
+  h1 em{font-style:italic; color:var(--gold-2)}
+  .lede{font-size:clamp(16px,2vw,19px); color:#CFC7B8; margin:0 0 34px; max-width:600px}
+  .actions{display:flex; flex-wrap:wrap; gap:14px; align-items:center}
+  .btn{
+    display:inline-block; text-decoration:none; padding:16px 32px; border-radius:2px;
+    font-size:15px; letter-spacing:.04em; transition:.2s; border:1px solid transparent;
+  }
+  .btn-main{background:var(--gold); color:#0A0A10; font-weight:600}
+  .btn-main:hover{background:var(--gold-2)}
+  .btn-ghost{border-color:var(--line); color:var(--cream)}
+  .btn-ghost:hover{border-color:var(--gold); color:var(--gold-2)}
+  .price-note{margin:18px 0 0; font-size:13px; color:var(--muted)}
+
+  /* sections */
+  section{padding:84px 0; border-bottom:1px solid var(--line)}
+  h2{
+    font-family:Georgia,serif; font-weight:400; font-size:clamp(26px,3.6vw,40px);
+    margin:0 0 16px; line-height:1.15;
+  }
+  .sub{color:var(--muted); margin:0 0 46px; max-width:620px}
+
+  .grid3{display:grid; grid-template-columns:repeat(3,1fr); gap:2px; background:var(--line)}
+  .card{background:var(--ink-2); padding:34px 28px}
+  .card .num{
+    font-family:Georgia,serif; font-size:13px; color:var(--gold);
+    letter-spacing:.16em; display:block; margin-bottom:16px;
+  }
+  .card h3{font-size:17px; margin:0 0 10px; font-weight:600}
+  .card p{margin:0; font-size:14.5px; color:#B8B0A2; line-height:1.7}
+
+  .shots{display:grid; grid-template-columns:1.4fr 1fr; gap:2px; background:var(--line)}
+  .shots img{width:100%; height:100%; object-fit:cover; display:block}
+
+  .list{display:grid; grid-template-columns:1fr 1fr; gap:12px 34px; padding:0; margin:0; list-style:none}
+  .list li{position:relative; padding-left:26px; color:#CFC7B8; font-size:15px}
+  .list li::before{content:"—"; position:absolute; left:0; color:var(--gold)}
+
+  details{border-top:1px solid var(--line); padding:20px 0}
+  details summary{
+    cursor:pointer; font-size:16px; font-weight:600; list-style:none;
+    display:flex; justify-content:space-between; gap:20px;
+  }
+  details summary::-webkit-details-marker{display:none}
+  details summary::after{content:"+"; color:var(--gold); font-weight:400}
+  details[open] summary::after{content:"–"}
+  details p{margin:14px 0 0; color:#B8B0A2; font-size:15px; max-width:760px}
+
+  /* final cta */
+  .buy{text-align:center; padding:96px 0}
+  .buy h2{margin-bottom:12px}
+  .buy p{color:var(--muted); margin:0 0 34px}
+
+  footer{padding:40px 0; font-size:13px; color:var(--muted); display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap}
+  footer a{color:var(--muted); text-decoration:none; border-bottom:1px solid var(--line)}
+  footer a:hover{color:var(--gold-2)}
+
+  @media(max-width:820px){
+    .grid3{grid-template-columns:1fr}
+    .shots{grid-template-columns:1fr}
+    .list{grid-template-columns:1fr}
+    .hero-in{padding:72px 0 64px}
+    section{padding:60px 0}
+  }
+</style>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Product",
+  "name":"Prime House — Emlak Ofisi İçin İngilizce Tek Sayfalık Web Sitesi Şablonu",
+  "description":"Yabancı müşteriye satış yapan emlak ofisleri için hazır İngilizce tek sayfalık web sitesi. Tek HTML dosyası, tüm görseller gömülü, hosting gerekmez. İlan yönetimi paneli dahil.",
+  "image":"https://ofis-demo.github.io/demo/satis/hero.jpg",
+  "brand":{"@type":"Brand","name":"Digitalvault"},
+  "offers":{
+    "@type":"Offer",
+    "url":"https://www.shopier.com/53695697",
+    "priceCurrency":"TRY",
+    "price":"2499",
+    "availability":"https://schema.org/InStock",
+    "seller":{"@type":"Organization","name":"Digitalvault"}
+  }
+}
+</script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <div class="brand">Digital<span>vault</span></div>
+    <a class="cta" href="https://www.shopier.com/53695697?utm_source=landing&utm_medium=cta&utm_campaign=prime-house" target="_blank" rel="noopener">Satın al — 2.499 TL</a>
+  </div>
+</header>
+
+<div class="hero">
+  <img class="hero-img" src="hero.jpg" alt="İngilizce emlak sitesi şablonu — havuzlu modern villa akşam görünümü" width="1920" height="1080">
+  <div class="wrap hero-in">
+    <p class="eyebrow">Emlak ofisleri için · İngilizce</p>
+    <h1>Yabancı müşteriniz siteyi açtığında<br><em>güven duysun.</em></h1>
+    <p class="lede">
+      Yabancıya satış yapan emlak ofisleri için hazır, tek sayfalık İngilizce web sitesi.
+      Tek HTML dosyası, bütün görseller içinde, hosting derdi yok. Dosyayı yükle, 10 dakikada yayında.
+    </p>
+    <div class="actions">
+      <a class="btn btn-main" href="https://www.shopier.com/53695697?utm_source=landing&utm_medium=cta&utm_campaign=prime-house" target="_blank" rel="noopener">Hemen satın al</a>
+      <a class="btn btn-ghost" href="https://ofis-demo.github.io/demo/prime-house-en/" target="_blank" rel="noopener">Canlı önizlemeyi gez →</a>
+    </div>
+    <p class="price-note">2.499 TL · tek seferlik ödeme · ödeme onayından sonra dosya e-posta ile gönderilir</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2>Neden emlak ofislerinin İngilizce sitesi olmalı?</h2>
+    <p class="sub">Antalya'dan Bodrum'a, yabancı alıcının ilk baktığı şey ofisin web sitesi. Türkçe bir sayfa ya da hiç site olmaması, en baştan güven kaybı demek.</p>
+    <div class="grid3">
+      <div class="card">
+        <span class="num">01</span>
+        <h3>Yabancı alıcı önce araştırıyor</h3>
+        <p>Almanya, İngiltere ve Körfez'den gelen alıcı ofisin adını Google'da arıyor. Kurumsal görünen bir site, ilk temasta ciddiye alınmanın en hızlı yolu.</p>
+      </div>
+      <div class="card">
+        <span class="num">02</span>
+        <h3>Instagram profili yetmiyor</h3>
+        <p>Sosyal medya hesabı kapanır, akışta kaybolur. Elinizde duran bir site ise her ilanda, her kartvizitte, her e-postada aynı yeri gösterir.</p>
+      </div>
+      <div class="card">
+        <span class="num">03</span>
+        <h3>Ajans parası ödemeden</h3>
+        <p>Benzer bir siteyi ajansa yaptırmak on binlerce lira ve haftalarca sürer. Burada hazır, denenmiş bir tasarımı bugün kendi sitenize taşıyorsunuz.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Ne alıyorsunuz?</h2>
+    <p class="sub">Tek bir HTML dosyası. İçinde her şey var — fotoğraflar, yazı tipleri, animasyonlar. Dışarıdan hiçbir şey yüklenmiyor, yani yavaş açılmıyor.</p>
+    <div class="shots">
+      <img src="hero.jpg" alt="Site ana ekranı: sinematik emlak sunumu" loading="lazy">
+      <img src="sahne.jpg" alt="İç mekân sahnesi ve ilan bölümü" loading="lazy">
+    </div>
+    <ul class="list" style="margin-top:44px">
+      <li>9 sahnelik sinematik anlatım (cephe, giriş, mutfak, salon…)</li>
+      <li>Tüm görseller dosyanın içinde gömülü — kırık görsel yok</li>
+      <li>Mobil, tablet ve masaüstünde düzgün görünüm</li>
+      <li>İlan yönetimi: portföyünüzü tarayıcıdan ekleyip siliyorsunuz</li>
+      <li>İletişim formu ve WhatsApp bağlantısı hazır</li>
+      <li>Hosting gerekmez: Netlify Drop'a sürükleyip yayınlıyorsunuz</li>
+      <li>Kurulum notu Türkçe, adım adım yazılı</li>
+      <li>Tek seferlik ödeme, aylık ücret yok</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Merak edilenler</h2>
+    <p class="sub">Satın almadan önce en çok sorulan dört şey.</p>
+
+    <details open>
+      <summary>Siteyi kendim düzenleyebilir miyim?</summary>
+      <p>Evet. Dosya tek bir HTML dosyası; metinleri, telefon numarasını, ofis adını ve fotoğrafları herhangi bir metin düzenleyiciyle değiştirebilirsiniz. İlanlarınızı ise kod bilmeden, tarayıcıdan yönetiyorsunuz.</p>
+    </details>
+    <details>
+      <summary>Hosting veya alan adı almam gerekiyor mu?</summary>
+      <p>Zorunlu değil. Dosyayı Netlify Drop gibi ücretsiz bir servise sürükleyip ücretsiz adresle yayınlayabilirsiniz. Kendi alan adınızı (ör. ofisiniz.com) bağlamak isterseniz onu ayrıca almanız gerekir; kurulum notunda nasıl yapıldığı yazıyor.</p>
+    </details>
+    <details>
+      <summary>Site İngilizce. Ben Türkçe de kullanabilir miyim?</summary>
+      <p>Şablon, yabancı müşteriye satış yapan ofisler düşünülerek İngilizce hazırlandı. Metinlerin tamamı dosyanın içinde düz metin olarak duruyor; istediğiniz dilde değiştirebilir ya da iki dilli kullanabilirsiniz.</p>
+    </details>
+    <details>
+      <summary>Dosya nasıl elime geçiyor?</summary>
+      <p>Ödeme onaylandıktan sonra siparişte verdiğiniz e-posta adresine indirme bağlantısı gönderiliyor. Genellikle aynı gün içinde ulaşır.</p>
+    </details>
+  </div>
+</section>
+
+<div class="buy">
+  <div class="wrap">
+    <h2>Bugün yayında olabilir.</h2>
+    <p>2.499 TL · tek seferlik · ödeme sonrası e-posta ile teslim</p>
+    <div class="actions" style="justify-content:center">
+      <a class="btn btn-main" href="https://www.shopier.com/53695697?utm_source=landing&utm_medium=cta&utm_campaign=prime-house" target="_blank" rel="noopener">Shopier'de satın al</a>
+      <a class="btn btn-ghost" href="https://ofis-demo.github.io/demo/prime-house-en/" target="_blank" rel="noopener">Önce gezin</a>
+    </div>
+  </div>
+</div>
+
+<footer class="wrap">
+  <div>© 2026 Digitalvault — dijital ürünler ve hazır web siteleri</div>
+  <div><a href="https://www.shopier.com/Digitalvault" target="_blank" rel="noopener">Mağaza</a></div>
+</footer>
+
+<!--
+  Meta Pixel: reklam hesabı açıldığında ID'yi buraya yazın, yorumu kaldırın.
+  <script>
+  !function(f,b,e,v,n,t,s){...}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init','PIXEL_ID'); fbq('track','PageView');
+  </script>
+
+  Google Analytics 4: ölçüm kimliğini buraya ekleyin.
+-->
+</body>
+</html>
