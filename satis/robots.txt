@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ofis-demo.github.io/demo/satis/sitemap.xml
