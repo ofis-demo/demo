@@ -1,0 +1,72 @@
+{
+  "acilis_ev_sayisi": 0,
+  "acilis_foto_saniye": 3.0,
+  "acilis_guven": "Sınırlı sınıf, günlük veli bilgilendirmesi.",
+  "acilis_kapanis": "firma reklamı + güven cümlesi",
+  "acilis_saniye": 8,
+  "agent": "AGENT_1 · Sektör & Marka DNA Stratejisti",
+  "bolum_slayt_fotograflari": 5,
+  "bolum_slaytlari": 4,
+  "bolumler": [
+    "Açılış klibi",
+    "Hero + canvas",
+    "Film geçişi",
+    "Metrik şeridi",
+    "Bento hizmetler",
+    "Sekmeli vitrin",
+    "Galeri",
+    "Yorumlar",
+    "İletişim + Footer"
+  ],
+  "demo_etiketi": "DEMO",
+  "film_gecisi": {
+    "anahtar_kare": "her kare",
+    "hareket_azaltma": "statik sahneler",
+    "motor": "scroll-scrub",
+    "sahne": 4,
+    "video": "film.mp4",
+    "yedek": "4 fotoğraf çapraz geçişi"
+  },
+  "font": {
+    "baslik": "Bricolage Grotesque",
+    "govde": "Instrument Sans"
+  },
+  "galeri_fotograflari": 3,
+  "hero_slayt_fotograflari": 3,
+  "hero_varyanti": "imza-2",
+  "kapanis_saniye": 5,
+  "kopya_korumasi": true,
+  "musteri_medyasi": {
+    "acilis": false,
+    "foto": 0,
+    "video": 0
+  },
+  "palet": {
+    "vurgu": "#e2695b",
+    "vurgu2": "#478890",
+    "vurgu3": "#80c653",
+    "yazi": "#2a211c",
+    "yuzey": "#ffffff",
+    "zemin": "#fdf8ef"
+  },
+  "panel_renkleri": {
+    "vurgu": false,
+    "yazi": false,
+    "zemin": false
+  },
+  "premium_katman": {
+    "doku": "gomulu-svg-grain",
+    "gorunurluk_derinligi": "css-view-timeline",
+    "kapsayici_sorgu": true,
+    "kaydirma_ilerlemesi": "css-scroll-timeline",
+    "mobil_form_16px": true,
+    "mobil_galeri": "scroll-snap",
+    "odak_durumu": ":has()",
+    "saydamlik_tercihi": true
+  },
+  "sanat_yonu": "Editoryal",
+  "sektor": "Anaokulu & Kreş",
+  "tema": "acik",
+  "yon_aciklama": "Dergi kapağı: asimetrik serif başlık, ince çizgiler, numaralı hizmet listesi.",
+  "yon_bolum_sirasi": "Hizmetler → Vitrin → Yorumlar → SSS → İletişim"
+}
