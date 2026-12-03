@@ -1,8 +1,0 @@
-{
-  "name": "Marka",
-  "short_name": "Marka",
-  "start_url": "./",
-  "display": "standalone",
-  "background_color": "#0a0b0a",
-  "theme_color": "#0a0b0a"
-}
