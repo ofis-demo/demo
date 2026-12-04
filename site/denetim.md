@@ -5,13 +5,13 @@ Denetçi: Mert (denetim ajanı) · 12 beceri · 47 kontrol
 Sonuç: **42/47 OK** · 5 uyarı
 
 ## Ölçüler
-- HTML: 160.3 KB
+- HTML: 160.0 KB
 - CSS: 0.0 KB
 - JS: 0.0 KB
-- Medya ve font: 13331.8 KB
+- Medya ve font: 14872.2 KB
 
 ## Yapı
-- [OK] Ana sayfa (index.html) — index.html · 160.3 KB
+- [OK] Ana sayfa (index.html) — index.html · 160.0 KB
 - [OK] Stil ve script — 9 gömülü style · 0 css dosya · 3 gömülü script · 0 js dosya
 - [OK] Yerel kaynaklar diskte — 33 yerel kaynak, hepsi bulundu
 - [OK] Bölüm çapaları — 32 çapa · 39 kimlik
@@ -41,15 +41,15 @@ Sonuç: **42/47 OK** · 5 uyarı
 - [!!] Yüklenen font ailesi (≤ 6) — 8 aile: bricolage grotesque, clash display, fraunces, gambetta, instrument sans, instrument serif, manrope, satoshi
 - [OK] Akışkan tipografi (clamp) — 160 clamp
 - [OK] Dengeli başlık satırı — 6 text-wrap
-- [OK] Renk/mesafe tokenları — 497 özel değişken
+- [OK] Renk/mesafe tokenları — 498 özel değişken
 
 ## Hareket
 - [OK] Hareket azaltma desteği — 7 prefers-reduced-motion
 - [OK] Hareket katmanı tanımlı — 20 @keyframes · 0 rAF
 
 ## SEO
-- [OK] Sayfa başlığı (10–70 karakter) — 43 karakter: Marka · Oto Çekici &amp; Kurtarma · Türkiye
-- [OK] Meta açıklama (40–170 karakter) — 88 karakter
+- [OK] Sayfa başlığı (10–70 karakter) — 37 karakter: Marka · Anaokulu &amp; Kreş · Türkiye
+- [OK] Meta açıklama (40–170 karakter) — 82 karakter
 - [OK] Canonical bağlantı — href="./"
 - [OK] Paylaşım kartı (og:) — 5 og etiketi
 - [OK] robots.txt — var
@@ -66,8 +66,8 @@ Sonuç: **42/47 OK** · 5 uyarı
 - [!!] KVKK / gizlilik metni — yok: çerez bandı bir KVKK/gizlilik metnine bağlanmalı
 
 ## Performans
-- [OK] HTML+CSS+JS bütçesi (≤ 1 MB) — 160.3 KB toplam
-- [!!] Medya bütçesi (≤ 12 MB) — 13331.8 KB medya ve font
+- [OK] HTML+CSS+JS bütçesi (≤ 1 MB) — 160.0 KB toplam
+- [!!] Medya bütçesi (≤ 12 MB) — 14872.2 KB medya ve font
 - [OK] Görsellerde lazy yükleme — 29 lazy · 30 img
 - [!!] Modern görsel formatı — 0 webp/avif izi
 

@@ -1,7 +1,7 @@
 {
   "acilis_ev_sayisi": 0,
   "acilis_foto_saniye": 3.0,
-  "acilis_guven": "7/24 tek numara; varış ve ücret önceden söylenir.",
+  "acilis_guven": "Sınırlı sınıf, günlük veli bilgilendirmesi.",
   "acilis_kapanis": "firma reklamı + güven cümlesi",
   "acilis_saniye": 8,
   "agent": "AGENT_1 · Sektör & Marka DNA Stratejisti",
@@ -28,12 +28,12 @@
     "yedek": "4 fotoğraf çapraz geçişi"
   },
   "font": {
-    "baslik": "Clash Display",
+    "baslik": "Bricolage Grotesque",
     "govde": "Instrument Sans"
   },
   "galeri_fotograflari": 3,
   "hero_slayt_fotograflari": 3,
-  "hero_varyanti": "imza-1",
+  "hero_varyanti": "imza-2",
   "kapanis_saniye": 5,
   "kopya_korumasi": true,
   "musteri_medyasi": {
@@ -42,12 +42,12 @@
     "video": 0
   },
   "palet": {
-    "vurgu": "#ffef3f",
-    "vurgu2": "#474d90",
-    "vurgu3": "#75d19b",
-    "yazi": "#f6f7f9",
-    "yuzey": "#121722",
-    "zemin": "#0a0d12"
+    "vurgu": "#e2695b",
+    "vurgu2": "#478890",
+    "vurgu3": "#80c653",
+    "yazi": "#2a211c",
+    "yuzey": "#ffffff",
+    "zemin": "#fdf8ef"
   },
   "panel_renkleri": {
     "vurgu": false,
@@ -65,8 +65,8 @@
     "saydamlik_tercihi": true
   },
   "sanat_yonu": "Editoryal",
-  "sektor": "Oto Çekici & Kurtarma",
-  "tema": "koyu",
+  "sektor": "Anaokulu & Kreş",
+  "tema": "acik",
   "yon_aciklama": "Dergi kapağı: asimetrik serif başlık, ince çizgiler, numaralı hizmet listesi.",
   "yon_bolum_sirasi": "Hizmetler → Vitrin → Yorumlar → SSS → İletişim"
 }

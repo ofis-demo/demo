@@ -1,20 +1,20 @@
 {
   "agent": "AGENT_2 · Sektörel Copywriter",
   "dil": "tr",
-  "giris": "7/24 çekici ve yol yardım: kaza, arıza, lastik ve akü. Konum ve araç bilgisini alıyor, tahmini varış süresini yazılı bildiriyoruz. Ücret işlem öncesi net.",
-  "h1": "Yolda kaldıysanız buradayız.",
+  "giris": "2–6 yaş için tam gün ve yarım gün program. Sınıf mevcudu sınırlı; her çocuğa bir öğretmen. Günlük fotoğraf ve beslenme takibi veliyle paylaşılır.",
+  "h1": "Oyunla başlar, merakla büyür.",
   "hizmetler": [
     {
-      "aciklama": "Kaza ve arıza aracı; varış süresi ve ücret baştan yazılı.",
-      "ad": "Çekici"
+      "aciklama": "07.30–18.30; kahvaltı, öğle yemeği ve atıştırmalık dahil.",
+      "ad": "Tam gün"
     },
     {
-      "aciklama": "Akü takviye, lastik değişimi ve yakıt ikmali.",
-      "ad": "Kurtarma & yol yardım"
+      "aciklama": "09.00–13.00; sabah etkinliği ve öğle yemeği.",
+      "ad": "Yarım gün"
     },
     {
-      "aciklama": "Planlı taşıma; araç durumu fotoğrafla raporlanır.",
-      "ad": "Şehirler arası"
+      "aciklama": "Haziran–Ağustos; bahçe, sanat ve su oyunları.",
+      "ad": "Yaz okulu"
     }
   ]
 }

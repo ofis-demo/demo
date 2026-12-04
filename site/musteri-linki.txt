@@ -1,2 +1,2 @@
-Süre doldu: 12 saatlik GitHub linki kapatıldı, adres artık açılmıyor.
-Yeni link için siteyi yeniden yayınlayın.
+https://ofis-demo.github.io/demo/site/
+Kazanç Ofisi · GitHub Pages · link 12 saat açık kalır, süre bitince adres kendiliğinden silinir.
