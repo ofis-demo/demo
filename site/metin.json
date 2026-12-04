@@ -1,0 +1,20 @@
+{
+  "agent": "AGENT_2 · Sektörel Copywriter",
+  "dil": "tr",
+  "giris": "7/24 çekici ve yol yardım: kaza, arıza, lastik ve akü. Konum ve araç bilgisini alıyor, tahmini varış süresini yazılı bildiriyoruz. Ücret işlem öncesi net.",
+  "h1": "Yolda kaldıysanız buradayız.",
+  "hizmetler": [
+    {
+      "aciklama": "Kaza ve arıza aracı; varış süresi ve ücret baştan yazılı.",
+      "ad": "Çekici"
+    },
+    {
+      "aciklama": "Akü takviye, lastik değişimi ve yakıt ikmali.",
+      "ad": "Kurtarma & yol yardım"
+    },
+    {
+      "aciklama": "Planlı taşıma; araç durumu fotoğrafla raporlanır.",
+      "ad": "Şehirler arası"
+    }
+  ]
+}
